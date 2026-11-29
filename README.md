@@ -8,10 +8,10 @@ A live civic data dashboard for Chicago, built with React and powered by the [Ch
 
 ## What It Shows
 
-- **Crime** — monthly trends, top crime types, breakdown by community area
-- **Transit** — CTA train vs bus ridership, busiest stations ranked
-- **Cameras** — red light and speed camera violations over time, worst intersections
-- **311** — service request types and requests by ward
+- **Crime** - monthly trends, top crime types, breakdown by community area
+- **Transit** - CTA train vs bus ridership, busiest stations ranked
+- **Cameras** - red light and speed camera violations over time, worst intersections
+- **311** - service request types and requests by ward
 
 ---
 
