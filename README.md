@@ -41,7 +41,7 @@ All data is free and public via the Socrata API:
 
 ## Background
 
-This project started as a C++ program analyzing Chicago red light camera data. After building tooling to parse and query that dataset locally, the next step was turning it into a live, shareable dashboard — pulling from the same data source but now visualized in real time across crime, transit, cameras, and city service requests.
+This project started as a C++ program analyzing Chicago red light camera data. After building tooling to parse and query that dataset locally, the next step was turning it into a live, shareable dashboard - pulling from the same data source but now visualized in real time across crime, transit, cameras, and city service requests.
 
 ---
 
